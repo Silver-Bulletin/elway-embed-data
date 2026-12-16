@@ -1,108 +1,108 @@
 team,order,player,displayname,frid,rookie,birthdate,qbert,qb_value_points,qb_injury_risk,injury_risk_category,injury_risk_display,current_injury,healthy_week_bestcase,healthy_week_worstcase,job_security,chance_start,current_starter
-ARI,QB1,Gardner Minshew II,Minshew,MinsGa00,,35201,71.1490260427939,0.7398216607470174,0.0960935451042175,High risk,🔴 High risk (9.6%),Out,23,23,Tenuous,,0
-ARI,QB2,Carson Beck,Beck,BeckCa01,R,37579,64.79850171472118,-0.7521493141391323,0.0580541137669381,Injury-prone,🟠 Injury-prone (5.8%),Out,14,15,Uncontroversial,,0
-ARI,QB3,Kedon Slovis,Slovis,SlovKe00,,36992,68.21319203555983,0.0500866247730273,0.058447028369033,Injury-prone,🟠 Injury-prone (5.8%),Healthy,,,Uncontroversial,,1
-ARI,QB4,Josh Johnson,Johnson,JohnJo05,,31547,71.36374083790125,0.7902660375621203,0.0571600531344022,Injury-prone,🟠 Injury-prone (5.7%),Healthy,,,Uncontroversial,,0
-ARI,QB5,Joey Aguilar,Aguilar,AguiJo00,R,37058,60.12648852148273,-1.84977648923451,0.0516348509300851,Average,🟡 Average (5.2%),Healthy,,,Uncontroversial,,0
-ATL,QB1,Michael Penix Jr.,Penix,PeniMi00,,36654,76.57129096045395,2.013710470137243,0.0508556804383608,Average,🟡 Average (5.1%),Out,18,18,Tenuous,,0
-ATL,QB2,Andy Dalton,Dalton,DaltAn00,,32079,64.687073450962,-0.7783278982563131,0.0601489176257602,Injury-prone,🟠 Injury-prone (6.0%),Healthy,,,Uncontroversial,,1
-ATL,QB3,Jack Strand,Strand,StraJa00,R,38161,63.20673908778356,-1.126112709224683,0.0474299894754619,Average,🟡 Average (4.7%),Healthy,,,Uncontroversial,,0
-BAL,QB1,Lamar Jackson,Jackson,JackLa00,,35437,93.13463266437954,5.90504664849623,0.0518717650308706,Average,🟡 Average (5.2%),Out,16,19,Rock Solid,,0
-BAL,QB2,Jacoby Brissett,Brissett,BrisJa00,,33949,78.76973557417035,2.530205704878765,0.0527266426423528,Average,🟡 Average (5.3%),Healthy,,,Tenuous,,1
-BAL,QB3,Tyler Huntley,Huntley,HuntTy01,,35829,76.05519879478584,1.89246150048301,0.0992581285239292,High risk,🔴 High risk (9.9%),Out,23,23,Uncontroversial,,0
-BAL,QB4,Joe Fagnano,Fagnano,FagnJo00,R,36981,60.77310163180485,-1.697863364783219,0.0500371921966104,Average,🟡 Average (5.0%),Healthy,,,Uncontroversial,,0
-BAL,QB5,Skylar Thompson,Thompson,ThomSk00,,35585,63.04788297215125,-1.163433834451912,0.1180925510975656,High risk,🔴 High risk (11.8%),Out,23,23,Uncontroversial,,0
-BUF,QB1,Josh Allen,Allen,AlleJo02,,35206,88.13424824863732,4.730273035145701,0.0189289237792248,Iron man,🔵 Iron man (1.9%),Healthy,,,Rock Solid,,1
-BUF,QB2,Kyle Allen,Allen,AlleKy00,,35132,61.06284765086566,-1.629791402816777,0.0660944519066638,Injury-prone,🟠 Injury-prone (6.6%),Healthy,,,Uncontroversial,,0
-CAR,QB1,Bryce Young,Young,YounBr01,,37097,83.78746554173888,3.709054424241224,0.0523200534097006,Average,🟡 Average (5.2%),Healthy,,,Uncontroversial,,1
-CAR,QB2,Kenny Pickett,Pickett,PickKe00,,35952,68.4126481979774,0.0969461893878301,0.0943448562143079,High risk,🔴 High risk (9.4%),Healthy,,,Uncontroversial,,0
-CAR,QB3,Haynes King,King,KingHa00,R,36900,59.55619291417661,-1.983759834427681,0.0522653246206632,Average,🟡 Average (5.2%),Healthy,,,Uncontroversial,,0
-CHI,QB1,Caleb Williams,Williams,WillCa03,,37213,84.72332767945241,3.9289227490961,0.0389031782208473,Below average,🟢 Below average (3.9%),Healthy,,,Uncontroversial,,1
-CHI,QB2,Tyson Bagent,Bagent,BageTy00,,36685,70.4334572148114,0.5717083103006922,0.0417967080032621,Average,🟡 Average (4.2%),Healthy,,,Uncontroversial,,0
-CHI,QB3,Case Keenum,Keenum,KeenCa00,,32190,64.64108379223549,-0.7891325550720597,0.0715702680544725,Injury-prone,🟠 Injury-prone (7.2%),Healthy,,,Uncontroversial,,0
-CIN,QB1,Joe Burrow,Burrow,BurrJo01,,35409,92.90337536049756,5.850715829921593,0.0481330393131304,Average,🟡 Average (4.8%),Healthy,,,Rock Solid,,1
-CIN,QB2,Joe Flacco,Flacco,FlacJo00,,31063,71.44520884644962,0.8094058593873259,0.034281927976194,Below average,🟢 Below average (3.4%),Healthy,,,Uncontroversial,,0
-CIN,QB3,Sean Clifford,Clifford,ClifSe00,,35990,65.22342522452071,-0.6523192039913542,0.0560403021857265,Injury-prone,🟠 Injury-prone (5.6%),Healthy,,,Uncontroversial,,0
-CLE,QB1,Deshaun Watson,Watson,WatsDe00,,34956,73.0068717155254,1.176297717894009,0.1263291918676001,High risk,🔴 High risk (12.6%),Out,23,23,Tenuous,,0
-CLE,QB2,Shedeur Sanders,Sanders,SandSh00,,37294,71.76737587232118,0.8850947044077249,0.0562855974021509,Injury-prone,🟠 Injury-prone (5.6%),Healthy,,,Tenuous,,1
-CLE,QB3,Dillon Gabriel,Gabriel,GabrDi00,,36888,70.15854856259813,0.507122189744605,0.0800516001986299,High risk,🔴 High risk (8.0%),Healthy,,,Uncontroversial,,0
-CLE,QB4,Taylen Green,Green,GreeTa00,R,37547,65.62995859110728,-0.5568096126669493,0.0497288550012112,Average,🟡 Average (5.0%),Healthy,,,Uncontroversial,,0
-DAL,QB1,Dak Prescott,Prescott,PresDa01,,34179,93.07282902695216,5.890526708343191,0.0368329715831066,Below average,🟢 Below average (3.7%),Healthy,,,Rock Solid,,1
-DAL,QB2,Sam Howell,Howell,HoweSa00,,36785,65.82781424417058,-0.5103260663741389,0.0475259037628845,Average,🟡 Average (4.8%),Healthy,,,Uncontroversial,,0
-DAL,QB3,Kyle Trask,Trask,TrasKy00,,35860,67.20313116806464,-0.1872137018329939,0.0566000936310609,Injury-prone,🟠 Injury-prone (5.7%),Healthy,,,Uncontroversial,,0
-DEN,QB1,Bo Nix,Nix,NixxBo00,,36581,78.68656251369424,2.510665303848529,0.0271369990914466,Iron man,🔵 Iron man (2.7%),Healthy,,,Uncontroversial,,1
-DEN,QB2,Jarrett Stidham,Stidham,StidJa00,,35285,69.95645282617416,0.459642492428917,0.0608958590057386,Injury-prone,🟠 Injury-prone (6.1%),Healthy,,,Uncontroversial,,0
-DEN,QB3,Sam Ehlinger,Ehlinger,EhliSa00,,36068,69.60043459859074,0.3760007591413486,0.0575501602096725,Injury-prone,🟠 Injury-prone (5.8%),Healthy,,,Uncontroversial,,0
-DET,QB1,Jared Goff,Goff,GoffJa00,,34621,83.84215084484318,3.721902006703634,0.0242224386721032,Iron man,🔵 Iron man (2.4%),Healthy,,,Rock Solid,,1
-DET,QB2,Joshua Dobbs,Dobbs,DobbJo00,,34725,70.21043868816176,0.5193130825315051,0.0464669713041134,Average,🟡 Average (4.6%),Healthy,,,Uncontroversial,,0
-DET,QB3,Luke Altmyer,Altmyer,AltmLu00,R,37551,61.73983946938274,-1.470741206127048,0.0497135423613953,Average,🟡 Average (5.0%),Healthy,,,Uncontroversial,,0
-GB,QB1,Jordan Love,Love,LoveJo03,,36101,90.57653993440732,5.304056886546275,0.037491616600787,Below average,🟢 Below average (3.7%),Healthy,,,Rock Solid,,1
-GB,QB2,Tyrod Taylor,Taylor,TaylTy00,,32723,71.79196694523468,0.8908720489438379,0.1332041120917263,High risk,🔴 High risk (13.3%),Healthy,,,Uncontroversial,,0
-GB,QB3,Cam Miller,Miller,MillCa00,,37060,62.54895638128457,-1.280649981295317,0.0516269165243664,Average,🟡 Average (5.2%),Healthy,,,Uncontroversial,,0
-HOU,QB1,C.J. Stroud,Stroud,StroCJ00,,37167,84.4463307346148,3.863846012045749,0.0448301173392921,Average,🟡 Average (4.5%),Healthy,,,Uncontroversial,,1
-HOU,QB2,Davis Mills,Mills,MillDa02,,36089,68.48356869713813,0.1136080145861826,0.0318840430008433,Below average,🟢 Below average (3.2%),Healthy,,,Uncontroversial,,0
-HOU,QB3,Graham Mertz,Mertz,MertGr00,,36866,63.30996940175972,-1.101860124048373,0.0524019440584255,Average,🟡 Average (5.2%),Out,23,23,Uncontroversial,,0
-IND,QB1,Anthony Richardson Sr.,Richardson,RichAn03,,37398,72.70838855838673,1.106173081889593,0.0754310553540588,High risk,🔴 High risk (7.5%),Healthy,,,Tenuous,,1
-IND,QB2,Riley Leonard,Leonard,LeonRi02,,37512,72.5532145771109,1.069717025009746,0.047566546341574,Average,🟡 Average (4.8%),Healthy,,,Uncontroversial,,0
-IND,QB3,Shane Buechele,Buechele,BuecSh00,,35803,63.23424984031382,-1.119649424911139,0.0568471947592405,Injury-prone,🟠 Injury-prone (5.7%),Healthy,,,Uncontroversial,,0
-JAX,QB1,Trevor Lawrence,Lawrence,LawrTr00,,36439,89.14456830903515,4.967634255666566,0.034691957411092,Below average,🟢 Below average (3.5%),Healthy,,,Uncontroversial,,1
-JAX,QB2,Quinn Ewers,Ewers,EwerQu00,,37695,69.30607478406512,0.3068448474784799,0.0480889884148282,Average,🟡 Average (4.8%),Healthy,,,Uncontroversial,,0
-JAX,QB3,Nick Mullens,Mullens,MullNi00,,34779,70.01772168289567,0.4740367929890875,0.0655893454813043,Injury-prone,🟠 Injury-prone (6.6%),Healthy,,,Uncontroversial,,0
-KC,QB1,Patrick Mahomes,Mahomes,MahoPa00,,34959,88.90711085752191,4.911846795115935,0.0329994034064925,Below average,🟢 Below average (3.3%),Healthy,,,Rock Solid,,1
-KC,QB2,Justin Fields,Fields,FielJu00,,36224,64.93900216215391,-0.7191406082907815,0.1303275134950409,High risk,🔴 High risk (13.0%),Healthy,,,Uncontroversial,,0
-KC,QB3,Garrett Nussmeier,Nussmeier,NussGa00,R,37293,63.29379466926989,-1.105660161675928,0.0507104102508972,Average,🟡 Average (5.1%),Healthy,,,Uncontroversial,,0
-LAC,QB1,Justin Herbert,Herbert,HerbJu00,,35864,74.00146250113268,1.409963555131358,0.0578382859466584,Injury-prone,🟠 Injury-prone (5.8%),Healthy,,,Uncontroversial,,1
-LAC,QB2,Trey Lance,Lance,LancTr00,,36655,68.48208991279691,0.1132605939321969,0.0983116510368448,High risk,🔴 High risk (9.8%),Out,15,15,Uncontroversial,,0
-LAC,QB3,DJ Uiagalelei,Uiagalelei,UiagDJ00,,36998,62.27328134951546,-1.345416152504546,0.0497800901349862,Average,🟡 Average (5.0%),Healthy,,,Uncontroversial,,0
-LAC,QB4,Jake Browning,Browning,BrowJa08,,35166,71.68507957864823,0.8657602880418219,0.0538671021402347,Average,🟡 Average (5.4%),Healthy,,,Uncontroversial,,0
-LAR,QB1,Matthew Stafford,Stafford,StafMa00,,32180,85.93054776997884,4.212543005049278,0.0368699812183219,Below average,🟢 Below average (3.7%),Healthy,,,Rock Solid,,1
-LAR,QB2,Stetson Bennett IV,Bennett,BennSt00,,35731,65.6484118435761,-0.5524742671657888,0.0571607715945595,Injury-prone,🟠 Injury-prone (5.7%),Healthy,,,Uncontroversial,,0
-LAR,QB3,Ty Simpson,Simpson,SimpTy00,R,37611,63.75671579652261,-0.9969030181957392,0.0494843883408663,Average,🟡 Average (4.9%),Healthy,,,Uncontroversial,,0
-LAR,QB4,Matthew Caldwell,Caldwell,CaldMa00,R,37764,62.38061553337079,-1.320199417845749,0.0489045697204152,Average,🟡 Average (4.9%),Out,23,23,Uncontroversial,,0
-LV,QB1,Fernando Mendoza,Mendoza,MendFe00,R,37895,70.6715074698085,0.6276350421218606,0.0721308786893679,Injury-prone,🟠 Injury-prone (7.2%),Healthy,,,Uncontroversial,,1
-LV,QB2,Aidan O'Connell,O'Connell,OConAi00,,36039,70.78922840636135,0.6552920057676573,0.0620230243592819,Injury-prone,🟠 Injury-prone (6.2%),Healthy,,,Uncontroversial,,0
-LV,QB3,Brett Rypien,Rypien,RypiBr00,,35255,61.49323961203525,-1.528676552968742,0.0542862549883933,Average,🟡 Average (5.4%),Healthy,,,Uncontroversial,,0
-MIA,QB1,Malik Willis,Willis,WillMa12,,36305,77.66365090681154,2.270345867452274,0.1099039650859973,High risk,🔴 High risk (11.0%),Out,14,23,Uncontroversial,,0
-MIA,QB2,Kyle McCord,McCord,McCoKy00,,37518,69.67318784904728,0.3930931648077524,0.0554324443194458,Injury-prone,🟠 Injury-prone (5.5%),Healthy,,,Uncontroversial,,1
-MIA,QB3,Brady Cook,Cook,CookBr03,,37176,62.25422647482493,-1.349892841121058,0.0540803101478236,Average,🟡 Average (5.4%),Healthy,,,Uncontroversial,,0
-MIN,QB1,Kirk Cousins,Cousins,CousKi00,,32374,81.40246550945315,3.148730482556122,0.0196417066760141,Iron man,🔵 Iron man (2.0%),Healthy,,,Uncontroversial,,1
-MIN,QB2,Kyler Murray,Murray,MurrKy00,,35649,75.78756550228724,1.829584628638586,0.0620570477920232,Injury-prone,🟠 Injury-prone (6.2%),Healthy,,,Uncontroversial,,0
-MIN,QB3,Carson Wentz,Wentz,WentCa00,,33968,63.72347003447175,-1.004713666491123,0.0721647168097059,Injury-prone,🟠 Injury-prone (7.2%),Healthy,,,Uncontroversial,,0
-MIN,QB4,Max Brosmer,Brosmer,BrosMa00,,36978,60.48140867232254,-1.766392734429507,0.064177123773485,Injury-prone,🟠 Injury-prone (6.4%),Healthy,,,Uncontroversial,,0
-NE,QB1,Drake Maye,Maye,MayeDr00,,37498,88.69758795767493,4.862622184832368,0.0522607099332725,Average,🟡 Average (5.2%),Out,16,23,Rock Solid,,0
-NE,QB2,Tommy DeVito,DeVito,DeViTo00,,36014,72.85100225758714,1.139678268049982,0.1041838489973675,High risk,🔴 High risk (10.4%),Healthy,,,Uncontroversial,,1
-NE,QB3,Behren Morton,Morton,MortBe00,R,37273,62.07925802792568,-1.390999343640953,0.0507884722175621,Average,🟡 Average (5.1%),Healthy,,,Uncontroversial,,0
-NO,QB1,Tyler Shough,Shough,ShouTy00,,36431,79.66693301196798,2.740990274275498,0.0642487069496774,Injury-prone,🟠 Injury-prone (6.4%),Out,15,17,Uncontroversial,,0
-NO,QB2,Spencer Rattler,Rattler,RattSp00,,36797,73.19965879477027,1.221590470382953,0.0465331977145541,Average,🟡 Average (4.7%),Healthy,,,Uncontroversial,,1
-NO,QB3,Zach Wilson,Wilson,WilsZa00,,36375,59.82349961615385,-1.920959690669532,0.0849194558760628,High risk,🔴 High risk (8.5%),Healthy,,,Uncontroversial,,0
-NYG,QB1,Jaxson Dart,Dart,DartJa00,,37754,80.00472435523669,2.820349844239961,0.0921522120408838,High risk,🔴 High risk (9.2%),Out,21,23,Uncontroversial,,0
-NYG,QB2,J.J. McCarthy,McCarthy,McCaJJ00,,37641,78.01968500904877,2.353991330277988,0.0796685726875892,High risk,🔴 High risk (8.0%),Healthy,,,Undetermined,100,1
-NYG,QB3,Jameis Winston,Winston,WinsJa00,,34340,72.45567155056872,1.046800592147637,0.0687463530467135,Injury-prone,🟠 Injury-prone (6.9%),Healthy,,,Undetermined,0,0
-NYG,QB4,Jake Haener,Haener,HaenJa00,,36229,62.53859700166252,-1.283083779343392,0.0569777861199029,Injury-prone,🟠 Injury-prone (5.7%),Healthy,,,Uncontroversial,,0
-NYJ,QB1,Geno Smith,Smith,SmitGe00,,33156,75.10862745992847,1.670077192619879,0.0847808484239412,High risk,🔴 High risk (8.5%),Healthy,,,Tenuous,,1
-NYJ,QB2,Cade Klubnik,Klubnik,KlubCa00,R,37904,66.86948509764373,-0.2655993952398076,0.0483796681416489,Average,🟡 Average (4.8%),Healthy,,,Uncontroversial,,0
-NYJ,QB3,Will Levis,Levis,LeviWi00,,36338,65.74232582408928,-0.5304104302567175,0.1184920918968457,High risk,🔴 High risk (11.8%),Healthy,,,Uncontroversial,,0
-PHI,QB1,Jalen Hurts,Hurts,HurtJa00,,36014,78.30349402454587,2.420668472456764,0.0602927111750391,Injury-prone,🟠 Injury-prone (6.0%),Out,23,23,Uncontroversial,,0
-PHI,QB2,Tanner McKee,McKee,McKeTa01,,36643,71.66303775560547,0.860581855755846,0.0502923621013993,Average,🟡 Average (5.0%),Healthy,,,Tenuous,,0
-PHI,QB3,Cole Payton,Payton,PaytCo00,R,37555,62.43061735532072,-1.308452156802917,0.0496982341900922,Average,🟡 Average (5.0%),Healthy,,,Uncontroversial,,0
-PHI,QB4,Joe Milton III,Milton,MiltJo00,,36591,74.20060478363355,1.456749377846889,0.0666682473979727,Injury-prone,🟠 Injury-prone (6.7%),Healthy,,,Tenuous,,1
-PIT,QB1,Mason Rudolph,Rudolph,RudoMa00,,34897,77.66212885977241,2.269988282804538,0.0534700163490978,Average,🟡 Average (5.3%),Healthy,,,Uncontroversial,,1
-PIT,QB2,Will Howard,Howard,HowaWi01,,37158,66.36244443872086,-0.3847218341313472,0.0512395400275869,Average,🟡 Average (5.1%),Healthy,,,Uncontroversial,,0
-PIT,QB3,Drew Allar,Allar,AllaDr00,R,38054,66.64079491894508,-0.3193271019980731,0.0478232095737387,Average,🟡 Average (4.8%),Healthy,,,Uncontroversial,,0
-SEA,QB1,Sam Darnold,Darnold,DarnSa00,,35586,81.35789257824453,3.138258666971559,0.0686140563202255,Injury-prone,🟠 Injury-prone (6.9%),Healthy,,,Rock Solid,,1
-SEA,QB2,Drew Lock,Lock,LockDr00,,35379,76.33763278695068,1.958815599272684,0.0664568643456047,Injury-prone,🟠 Injury-prone (6.6%),Out,23,23,Uncontroversial,,0
-SEA,QB3,Jalen Milroe,Milroe,MilrJa00,,37603,64.17533849039043,-0.8985532006982301,0.0495148842592798,Average,🟡 Average (5.0%),Healthy,,,Uncontroversial,,0
-SEA,QB4,Adrian Martinez,Martinez,MartAd00,,36532,63.63101077692028,-1.026435735646345,0.0537620763058654,Average,🟡 Average (5.4%),Healthy,,,Uncontroversial,,0
-SF,QB1,Brock Purdy,Purdy,PurdBr00,,36521,99.50781185609834,7.402340081380145,0.0522671282879705,Average,🟡 Average (5.2%),Healthy,,,Uncontroversial,,1
-SF,QB2,Mac Jones,Jones,JoneMa05,,36043,72.70831069685694,1.106154789361842,0.0438167444487701,Average,🟡 Average (4.4%),Healthy,,,Uncontroversial,,0
-SF,QB3,Kurtis Rourke,Rourke,RourKu01,,36824,63.35504526180234,-1.091270152043333,0.0525711750374239,Average,🟡 Average (5.3%),Healthy,,,Uncontroversial,,0
-TB,QB1,Baker Mayfield,Mayfield,MayfBa00,,34803,75.8976359844228,1.855444220076106,0.0499590004693294,Average,🟡 Average (5.0%),Healthy,,,Uncontroversial,,1
-TB,QB2,Jalon Daniels,Daniels,DaniJa03,R,37558,67.35937445047553,-0.1505064269159441,0.0506645656327138,Average,🟡 Average (5.1%),Healthy,,,Uncontroversial,,0
-TB,QB3,Easton Stick,Stick,SticEa00,,34957,68.27068738420225,0.0635943899486128,0.0578018107999807,Injury-prone,🟠 Injury-prone (5.8%),Healthy,,,Uncontroversial,,0
-TEN,QB1,Cam Ward,Ward,WardCa00,,37401,77.41115121253335,2.211024432627537,0.0337124870266656,Below average,🟢 Below average (3.4%),Healthy,,,Uncontroversial,,1
-TEN,QB2,Mitchell Trubisky,Trubisky,TrubMi00,,34566,73.25310046572854,1.234145878062707,0.0502397414111501,Average,🟡 Average (5.0%),Healthy,,,Uncontroversial,,0
-TEN,QB3,Hendon Hooker,Hooker,HookHe00,,35808,65.05967486366384,-0.6907901668448612,0.0568254787215662,Injury-prone,🟠 Injury-prone (5.7%),Healthy,,,Uncontroversial,,0
-WAS,QB1,Jayden Daniels,Daniels,DaniJa02,,36878,83.78020052002091,3.707347604303976,0.0793643314155728,High risk,🔴 High risk (7.9%),Healthy,,,Uncontroversial,,1
-WAS,QB2,Marcus Mariota,Mariota,MariMa01,,34272,80.20658901148965,2.867775252352081,0.1049009071258508,High risk,🔴 High risk (10.5%),Healthy,,,Uncontroversial,,0
-WAS,QB3,Athan Kaliakmanis,Kaliakmanis,KaliAt00,R,37853,64.4628163142219,-0.831014120943197,0.0485702602032926,Average,🟡 Average (4.9%),Healthy,,,Uncontroversial,,0
-WAS,QB4,Sam Hartman,Hartman,HartSa00,,36370,61.1773530211301,-1.602889893574784,0.0544337119504065,Average,🟡 Average (5.4%),Healthy,,,Uncontroversial,,0
+ARI,QB1,Gardner Minshew II,Minshew,MinsGa00,,35201,71.11476886317061,0.7317733933853001,0.0961021885409143,High risk,🔴 High risk (9.6%),Out,23,23,Tenuous,,0
+ARI,QB2,Carson Beck,Beck,BeckCa01,R,37579,64.7623723027717,-0.7606374375103092,0.0580346112179878,Injury-prone,🟠 Injury-prone (5.8%),Out,14,15,Uncontroversial,,0
+ARI,QB3,Kedon Slovis,Slovis,SlovKe00,,36992,68.18083909146429,0.0424857321460555,0.0584409131753443,Injury-prone,🟠 Injury-prone (5.8%),Healthy,,,Uncontroversial,,1
+ARI,QB4,Josh Johnson,Johnson,JohnJo05,,31547,71.33620065068263,0.7837958379612032,0.0571888208679869,Injury-prone,🟠 Injury-prone (5.7%),Healthy,,,Uncontroversial,,0
+ARI,QB5,Joey Aguilar,Aguilar,AguiJo00,R,37058,60.08058756781519,-1.860560305979975,0.0516507232007171,Average,🟡 Average (5.2%),Healthy,,,Uncontroversial,,0
+ATL,QB1,Michael Penix Jr.,Penix,PeniMi00,,36654,76.2818238921485,1.945704043929567,0.0500524683032303,Average,🟡 Average (5.0%),Out,18,18,Tenuous,,0
+ATL,QB2,Andy Dalton,Dalton,DaltAn00,,32079,70.59082441239083,0.6086796340935643,0.0579660437260387,Injury-prone,🟠 Injury-prone (5.8%),Healthy,,,Uncontroversial,,1
+ATL,QB3,Jack Strand,Strand,StraJa00,R,38161,63.18071794273044,-1.132226030132839,0.0474446338582108,Average,🟡 Average (4.7%),Healthy,,,Uncontroversial,,0
+BAL,QB1,Lamar Jackson,Jackson,JackLa00,,35437,92.7965910751947,5.825628286592051,0.0518812525574654,Average,🟡 Average (5.2%),Out,16,19,Rock Solid,,0
+BAL,QB2,Jacoby Brissett,Brissett,BrisJa00,,33949,80.94854047752375,3.042086851664235,0.0517109409498603,Average,🟡 Average (5.2%),Healthy,,,Tenuous,,1
+BAL,QB3,Tyler Huntley,Huntley,HuntTy01,,35829,75.79163728210403,1.830541238988999,0.0992479721354198,High risk,🔴 High risk (9.9%),Out,23,23,Uncontroversial,,0
+BAL,QB4,Joe Fagnano,Fagnano,FagnJo00,R,36981,60.64534729484888,-1.727877542008168,0.0500545594023946,Average,🟡 Average (5.0%),Healthy,,,Uncontroversial,,0
+BAL,QB5,Skylar Thompson,Thompson,ThomSk00,,35585,62.9520388068875,-1.185951142519466,0.1180961064683645,High risk,🔴 High risk (11.8%),Out,23,23,Uncontroversial,,0
+BUF,QB1,Josh Allen,Allen,AlleJo02,,35206,89.28389744634636,5.000367777827143,0.0185508027141372,Iron man,🔵 Iron man (1.9%),Healthy,,,Rock Solid,,1
+BUF,QB2,Kyle Allen,Allen,AlleKy00,,35132,60.98335238643436,-1.648467754728082,0.066104750374976,Injury-prone,🟠 Injury-prone (6.6%),Healthy,,,Uncontroversial,,0
+CAR,QB1,Bryce Young,Young,YounBr01,,37097,84.94331123174821,3.980604950127411,0.0516490030215467,Average,🟡 Average (5.2%),Healthy,,,Uncontroversial,,1
+CAR,QB2,Kenny Pickett,Pickett,PickKe00,,35952,68.15602056882649,0.036654951331396,0.0943571402004538,High risk,🔴 High risk (9.4%),Healthy,,,Uncontroversial,,0
+CAR,QB3,Haynes King,King,KingHa00,R,36900,59.51983127181119,-1.992302517237128,0.052281380011441,Average,🟡 Average (5.2%),Healthy,,,Uncontroversial,,0
+CHI,QB1,Caleb Williams,Williams,WillCa03,,37213,85.23351925651819,4.048785454172068,0.0381624642145978,Below average,🟢 Below average (3.8%),Healthy,,,Uncontroversial,,1
+CHI,QB2,Tyson Bagent,Bagent,BageTy00,,36685,70.2481381725016,0.5281700734660292,0.0418206177989962,Average,🟡 Average (4.2%),Healthy,,,Uncontroversial,,0
+CHI,QB3,Case Keenum,Keenum,KeenCa00,,32190,64.47402863501354,-0.82837993574556,0.07160731480102,Injury-prone,🟠 Injury-prone (7.2%),Healthy,,,Uncontroversial,,0
+CIN,QB1,Joe Burrow,Burrow,BurrJo01,,35409,91.78331818725192,5.587573338630221,0.0477535498964698,Average,🟡 Average (4.8%),Healthy,,,Rock Solid,,1
+CIN,QB2,Joe Flacco,Flacco,FlacJo00,,31063,71.11823619486357,0.7325879967123563,0.0342989103591093,Below average,🟢 Below average (3.4%),Healthy,,,Uncontroversial,,0
+CIN,QB3,Sean Clifford,Clifford,ClifSe00,,35990,65.18294677553708,-0.6618290755975497,0.0560574486211129,Injury-prone,🟠 Injury-prone (5.6%),Healthy,,,Uncontroversial,,0
+CLE,QB1,Deshaun Watson,Watson,WatsDe00,,34956,72.71090261967532,1.106763727051771,0.1263039810164436,High risk,🔴 High risk (12.6%),Out,23,23,Tenuous,,0
+CLE,QB2,Shedeur Sanders,Sanders,SandSh00,,37294,76.34560108327192,1.960687644196286,0.0522196064446105,Average,🟡 Average (5.2%),Healthy,,,Tenuous,,1
+CLE,QB3,Dillon Gabriel,Gabriel,GabrDi00,,36888,69.92879557419876,0.4531447900250385,0.0800468469299837,High risk,🔴 High risk (8.0%),Healthy,,,Uncontroversial,,0
+CLE,QB4,Taylen Green,Green,GreeTa00,R,37547,65.59667308541844,-0.5646295981998959,0.0497441721106924,Average,🟡 Average (5.0%),Healthy,,,Uncontroversial,,0
+DAL,QB1,Dak Prescott,Prescott,PresDa01,,34179,93.0782882683852,5.891809284291601,0.036848067227101,Below average,🟢 Below average (3.7%),Healthy,,,Rock Solid,,1
+DAL,QB2,Sam Howell,Howell,HoweSa00,,36785,65.78226913379578,-0.5210262824849264,0.0475168743851043,Average,🟡 Average (4.8%),Healthy,,,Uncontroversial,,0
+DAL,QB3,Kyle Trask,Trask,TrasKy00,,35860,67.15758229181205,-0.1979148026865321,0.0566174010707071,Injury-prone,🟠 Injury-prone (5.7%),Healthy,,,Uncontroversial,,0
+DEN,QB1,Bo Nix,Nix,NixxBo00,,36581,79.09416078492657,2.606425080313627,0.0272524633398398,Iron man,🔵 Iron man (2.7%),Healthy,,,Uncontroversial,,1
+DEN,QB2,Jarrett Stidham,Stidham,StidJa00,,35285,69.79487918087268,0.4216829198577642,0.0608995296961441,Injury-prone,🟠 Injury-prone (6.1%),Healthy,,,Uncontroversial,,0
+DEN,QB3,Sam Ehlinger,Ehlinger,EhliSa00,,36068,69.53163277710091,0.3598366889986123,0.0575508862877727,Injury-prone,🟠 Injury-prone (5.8%),Healthy,,,Uncontroversial,,0
+DET,QB1,Jared Goff,Goff,GoffJa00,,34621,83.94725417471095,3.746594631977647,0.0239558055190952,Iron man,🔵 Iron man (2.4%),Healthy,,,Rock Solid,,1
+DET,QB2,Joshua Dobbs,Dobbs,DobbJo00,,34725,70.00708509249235,0.4715378679659429,0.0464807585865568,Average,🟡 Average (4.6%),Healthy,,,Uncontroversial,,0
+DET,QB3,Luke Altmyer,Altmyer,AltmLu00,R,37551,61.70688864327183,-1.478482563157784,0.0497288550012112,Average,🟡 Average (5.0%),Healthy,,,Uncontroversial,,0
+GB,QB1,Jordan Love,Love,LoveJo03,,36101,91.3713384397318,5.4907841927602,0.0364678255012676,Below average,🟢 Below average (3.6%),Healthy,,,Rock Solid,,1
+GB,QB2,Tyrod Taylor,Taylor,TaylTy00,,32723,71.5426196635113,0.8322912313956694,0.1331945093118235,High risk,🔴 High risk (13.3%),Healthy,,,Uncontroversial,,0
+GB,QB3,Cam Miller,Miller,MillCa00,,37060,62.51340315830522,-1.28900273675432,0.0516427864888197,Average,🟡 Average (5.2%),Healthy,,,Uncontroversial,,0
+HOU,QB1,C.J. Stroud,Stroud,StroCJ00,,37167,84.26840676074472,3.822045147890785,0.0433820650638552,Average,🟡 Average (4.3%),Healthy,,,Uncontroversial,,1
+HOU,QB2,Davis Mills,Mills,MillDa02,,36089,68.24977366963907,0.0586809917009462,0.0318961613423345,Below average,🟢 Below average (3.2%),Healthy,,,Uncontroversial,,0
+HOU,QB3,Graham Mertz,Mertz,MertGr00,,36866,63.27326861825284,-1.110482483544862,0.0524180390961371,Average,🟡 Average (5.2%),Out,23,23,Uncontroversial,,0
+IND,QB1,Anthony Richardson Sr.,Richardson,RichAn03,,37398,75.1872486994306,1.688548204033568,0.0743528244651191,Injury-prone,🟠 Injury-prone (7.4%),Healthy,,,Tenuous,,1
+IND,QB2,Riley Leonard,Leonard,LeonRi02,,37512,72.44002687985275,1.043125085462827,0.0475890418349378,Average,🟡 Average (4.8%),Healthy,,,Uncontroversial,,0
+IND,QB3,Shane Buechele,Buechele,BuecSh00,,35803,63.19294687609905,-1.129353005371855,0.0568645732041636,Injury-prone,🟠 Injury-prone (5.7%),Healthy,,,Uncontroversial,,0
+JAX,QB1,Trevor Lawrence,Lawrence,LawrTr00,,36439,88.96427195095397,4.92527603148881,0.0339336411998182,Below average,🟢 Below average (3.4%),Healthy,,,Uncontroversial,,1
+JAX,QB2,Quinn Ewers,Ewers,EwerQu00,,37695,69.11113080091995,0.2610453591912584,0.0480993087921364,Average,🟡 Average (4.8%),Healthy,,,Uncontroversial,,0
+JAX,QB3,Nick Mullens,Mullens,MullNi00,,34779,69.89321275679903,0.4447850817517565,0.0656065383532468,Injury-prone,🟠 Injury-prone (6.6%),Healthy,,,Uncontroversial,,0
+KC,QB1,Patrick Mahomes,Mahomes,MahoPa00,,34959,88.31931217625457,4.77375133618658,0.0329066558743813,Below average,🟢 Below average (3.3%),Healthy,,,Rock Solid,,1
+KC,QB2,Justin Fields,Fields,FielJu00,,36224,64.62792040243514,-0.792225117906033,0.1302778766815279,High risk,🔴 High risk (13.0%),Healthy,,,Uncontroversial,,0
+KC,QB3,Garrett Nussmeier,Nussmeier,NussGa00,R,37293,63.26106756449229,-1.113348958363848,0.0507260135530588,Average,🟡 Average (5.1%),Healthy,,,Uncontroversial,,0
+LAC,QB1,Justin Herbert,Herbert,HerbJu00,,35864,76.19384615818494,1.925034848957801,0.0578174975189288,Injury-prone,🟠 Injury-prone (5.8%),Healthy,,,Uncontroversial,,1
+LAC,QB2,Trey Lance,Lance,LancTr00,,36655,68.3217836156117,0.075598767894535,0.0983349345581891,High risk,🔴 High risk (9.8%),Out,16,16,Uncontroversial,,0
+LAC,QB3,DJ Uiagalelei,Uiagalelei,UiagDJ00,,36998,62.13719342826339,-1.37738819418985,0.0497979113981269,Average,🟡 Average (5.0%),Healthy,,,Uncontroversial,,0
+LAC,QB4,Jake Browning,Browning,BrowJa08,,35166,71.46515241959405,0.8140913358503442,0.0538693916990928,Average,🟡 Average (5.4%),Healthy,,,Uncontroversial,,0
+LAR,QB1,Matthew Stafford,Stafford,StafMa00,,32180,84.77852146330486,3.941889792327155,0.0373414264674852,Below average,🟢 Below average (3.7%),Healthy,,,Rock Solid,,1
+LAR,QB2,Stetson Bennett IV,Bennett,BennSt00,,35731,65.60835825293074,-0.5618843239730162,0.0571782400897568,Injury-prone,🟠 Injury-prone (5.7%),Healthy,,,Uncontroversial,,0
+LAR,QB3,Ty Simpson,Simpson,SimpTy00,R,37611,63.72444948776936,-1.004483557004757,0.0494996340738724,Average,🟡 Average (4.9%),Healthy,,,Uncontroversial,,0
+LAR,QB4,Matthew Caldwell,Caldwell,CaldMa00,R,37764,62.34885684893124,-1.32766069709397,0.0489196460099004,Average,🟡 Average (4.9%),Out,23,23,Uncontroversial,,0
+LV,QB1,Fernando Mendoza,Mendoza,MendFe00,R,37895,71.4079598696734,0.8006547091951051,0.0745350181263782,Injury-prone,🟠 Injury-prone (7.5%),Healthy,,,Uncontroversial,,1
+LV,QB2,Aidan O'Connell,O'Connell,OConAi00,,36039,70.33703842431146,0.5490560016993968,0.0620520683052983,Injury-prone,🟠 Injury-prone (6.2%),Healthy,,,Uncontroversial,,0
+LV,QB3,Brett Rypien,Rypien,RypiBr00,,35255,61.41330032601275,-1.547457221829653,0.0543006574871348,Average,🟡 Average (5.4%),Healthy,,,Uncontroversial,,0
+MIA,QB1,Malik Willis,Willis,WillMa12,,36305,77.40301198809044,2.209112230421928,0.1098743017068269,High risk,🔴 High risk (11.0%),Out,14,23,Uncontroversial,,0
+MIA,QB2,Kyle McCord,McCord,McCoKy00,,37518,70.68211214953645,0.6301264701575143,0.0514779022884959,Average,🟡 Average (5.1%),Healthy,,,Uncontroversial,,1
+MIA,QB3,Brady Cook,Cook,CookBr03,,37176,62.03298470530805,-1.401870643503842,0.0540768194365769,Average,🟡 Average (5.4%),Healthy,,,Uncontroversial,,0
+MIN,QB1,Kirk Cousins,Cousins,CousKi00,,32374,81.02849926585704,3.060872102332904,0.01965003851605,Iron man,🔵 Iron man (2.0%),Healthy,,,Uncontroversial,,1
+MIN,QB2,Kyler Murray,Murray,MurrKy00,,35649,75.77319548245629,1.826208584175369,0.0620739744098065,Injury-prone,🟠 Injury-prone (6.2%),Healthy,,,Uncontroversial,,0
+MIN,QB3,Carson Wentz,Wentz,WentCa00,,33968,63.69534571443778,-1.011321100304675,0.0721675376957672,Injury-prone,🟠 Injury-prone (7.2%),Healthy,,,Uncontroversial,,0
+MIN,QB4,Max Brosmer,Brosmer,BrosMa00,,36978,60.43686870420424,-1.776856805775729,0.0641410366524213,Injury-prone,🟠 Injury-prone (6.4%),Healthy,,,Uncontroversial,,0
+NE,QB1,Drake Maye,Maye,MayeDr00,,37498,88.69337740994663,4.861632972812313,0.0522621028727459,Average,🟡 Average (5.2%),Out,16,17,Rock Solid,,0
+NE,QB2,Tommy DeVito,DeVito,DeViTo00,,36014,72.67389780346218,1.098069939126741,0.1041136570969765,High risk,🔴 High risk (10.4%),Healthy,,,Uncontroversial,,1
+NE,QB3,Behren Morton,Morton,MortBe00,R,37273,62.03464654041704,-1.401480217513867,0.0508040982534817,Average,🟡 Average (5.1%),Healthy,,,Uncontroversial,,0
+NO,QB1,Tyler Shough,Shough,ShouTy00,,36431,79.387821678457,2.675416789812282,0.0642582488145015,Injury-prone,🟠 Injury-prone (6.4%),Out,15,17,Uncontroversial,,0
+NO,QB2,Spencer Rattler,Rattler,RattSp00,,36797,76.87551337454028,2.085183467999821,0.0458973084771814,Average,🟡 Average (4.6%),Healthy,,,Uncontroversial,,1
+NO,QB3,Zach Wilson,Wilson,WilsZa00,,36375,59.61343793044374,-1.970310881504234,0.084894317297921,High risk,🔴 High risk (8.5%),Healthy,,,Uncontroversial,,0
+NYG,QB1,Jaxson Dart,Dart,DartJa00,,37754,79.71441615664477,2.75214580569216,0.0921446069885793,High risk,🔴 High risk (9.2%),Out,21,23,Uncontroversial,,0
+NYG,QB2,J.J. McCarthy,McCarthy,McCaJJ00,,37641,77.61384067303459,2.258643617494898,0.084245932284965,High risk,🔴 High risk (8.4%),Healthy,,,Undetermined,100,1
+NYG,QB3,Jameis Winston,Winston,WinsJa00,,34340,70.15300569032615,0.5058199658462209,0.0687574468079813,Injury-prone,🟠 Injury-prone (6.9%),Healthy,,,Undetermined,0,0
+NYG,QB4,Jake Haener,Haener,HaenJa00,,36229,62.45841061655359,-1.30192250083836,0.0569823241567756,Injury-prone,🟠 Injury-prone (5.7%),Healthy,,,Uncontroversial,,0
+NYJ,QB1,Geno Smith,Smith,SmitGe00,,33156,75.50582800309711,1.763394161582104,0.082493256235136,High risk,🔴 High risk (8.2%),Healthy,,,Tenuous,,1
+NYJ,QB2,Cade Klubnik,Klubnik,KlubCa00,R,37904,66.84292836895868,-0.2718385443775998,0.0483945908483076,Average,🟡 Average (4.8%),Healthy,,,Uncontroversial,,0
+NYJ,QB3,Will Levis,Levis,LeviWi00,,36338,65.47507335674032,-0.5931978323124396,0.1184440967281716,High risk,🔴 High risk (11.8%),Healthy,,,Uncontroversial,,0
+PHI,QB1,Jalen Hurts,Hurts,HurtJa00,,36014,77.9692993474557,2.342153891231422,0.0603057769047646,Injury-prone,🟠 Injury-prone (6.0%),Out,23,23,Uncontroversial,,0
+PHI,QB2,Tanner McKee,McKee,McKeTa01,,36643,72.28610706651442,1.006963678609295,0.0503000407456908,Average,🟡 Average (5.0%),Healthy,,,Tenuous,,0
+PHI,QB3,Cole Payton,Payton,PaytCo00,R,37555,62.39582701181919,-1.316625683905418,0.0497135423613953,Average,🟡 Average (5.0%),Healthy,,,Uncontroversial,,0
+PHI,QB4,Joe Milton III,Milton,MiltJo00,,36591,72.66488862523494,1.095953352884688,0.068237703736726,Injury-prone,🟠 Injury-prone (6.8%),Healthy,,,Tenuous,,1
+PIT,QB1,Mason Rudolph,Rudolph,RudoMa00,,34897,77.13465435458967,2.146065184321753,0.054528846088201,Average,🟡 Average (5.5%),Healthy,,,Uncontroversial,,1
+PIT,QB2,Will Howard,Howard,HowaWi01,,37158,66.32559279599968,-0.3933796359877732,0.0512552973492805,Average,🟡 Average (5.1%),Healthy,,,Uncontroversial,,0
+PIT,QB3,Drew Allar,Allar,AllaDr00,R,38054,66.60877390439624,-0.326850012205987,0.0478379692691015,Average,🟡 Average (4.8%),Healthy,,,Uncontroversial,,0
+SEA,QB1,Sam Darnold,Darnold,DarnSa00,,35586,83.45020535235037,3.629819641795318,0.0685385527801951,Injury-prone,🟠 Injury-prone (6.9%),Healthy,,,Rock Solid,,1
+SEA,QB2,Drew Lock,Lock,LockDr00,,35379,76.07672468799979,1.897518721938212,0.0664859574293387,Injury-prone,🟠 Injury-prone (6.6%),Out,23,23,Uncontroversial,,0
+SEA,QB3,Jalen Milroe,Milroe,MilrJa00,,37603,63.76568737090862,-0.9947952664745486,0.0495301388982379,Average,🟡 Average (5.0%),Healthy,,,Uncontroversial,,0
+SEA,QB4,Adrian Martinez,Martinez,MartAd00,,36532,63.59177284693117,-1.035654163863299,0.0537785653936356,Average,🟡 Average (5.4%),Healthy,,,Uncontroversial,,0
+SF,QB1,Brock Purdy,Purdy,PurdBr00,,36521,99.41477363860952,7.380481993310966,0.051448190722582,Average,🟡 Average (5.1%),Healthy,,,Uncontroversial,,1
+SF,QB2,Mac Jones,Jones,JoneMa05,,36043,72.39204958118128,1.031853459157129,0.043834917942788,Average,🟡 Average (4.4%),Healthy,,,Uncontroversial,,0
+SF,QB3,Kurtis Rourke,Rourke,RourKu01,,36824,63.3142651357297,-1.100850898657218,0.0525873191691505,Average,🟡 Average (5.3%),Healthy,,,Uncontroversial,,0
+TB,QB1,Baker Mayfield,Mayfield,MayfBa00,,34803,76.1408797180636,1.912591090423604,0.050661149555364,Average,🟡 Average (5.1%),Healthy,,,Uncontroversial,,1
+TB,QB2,Jalon Daniels,Daniels,DaniJa03,R,37558,67.17668164597058,-0.1934276642123706,0.0506664541571896,Average,🟡 Average (5.1%),Healthy,,,Uncontroversial,,0
+TB,QB3,Easton Stick,Stick,SticEa00,,34957,68.14923482869376,0.0350607322089851,0.0578143507622574,Injury-prone,🟠 Injury-prone (5.8%),Healthy,,,Uncontroversial,,0
+TEN,QB1,Cam Ward,Ward,WardCa00,,37401,77.43662579207336,2.217009345259569,0.0336704167004151,Below average,🟢 Below average (3.4%),Healthy,,,Uncontroversial,,1
+TEN,QB2,Mitchell Trubisky,Trubisky,TrubMi00,,34566,73.04486007869433,1.185222577055782,0.0502618736737189,Average,🟡 Average (5.0%),Healthy,,,Uncontroversial,,0
+TEN,QB3,Hendon Hooker,Hooker,HookHe00,,35808,65.01855529181807,-0.7004506617149362,0.0568428509279053,Injury-prone,🟠 Injury-prone (5.7%),Healthy,,,Uncontroversial,,0
+WAS,QB1,Jayden Daniels,Daniels,DaniJa02,,36878,83.67102421541911,3.681698087949686,0.0802001780352767,High risk,🔴 High risk (8.0%),Healthy,,,Uncontroversial,,1
+WAS,QB2,Marcus Mariota,Mariota,MariMa01,,34272,79.91514320696751,2.799303948466636,0.1049159304629908,High risk,🔴 High risk (10.5%),Healthy,,,Uncontroversial,,0
+WAS,QB3,Athan Kaliakmanis,Kaliakmanis,KaliAt00,R,37853,64.43674372289519,-0.8371395284670392,0.0485852386966215,Average,🟡 Average (4.9%),Healthy,,,Uncontroversial,,0
+WAS,QB4,Sam Hartman,Hartman,HartSa00,,36370,61.1384733919644,-1.612024143793014,0.0544503951783344,Average,🟡 Average (5.4%),Healthy,,,Uncontroversial,,0
