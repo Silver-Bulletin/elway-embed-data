@@ -1,175 +1,175 @@
 {
-  "approved_data_updated_at": "2026-12-19T20:16:57.205786+00:00",
+  "approved_data_updated_at": "2026-12-21T17:13:17.002231+00:00",
   "files": {
     "elway-conditional": {
       "path": "data/latest/elway-conditional.csv",
       "rows": 32,
-      "sha256": "dfdc70323680e771e5ca5b9a8b2c018938b51cd37ce1867eec2b53d0e873d7d9"
+      "sha256": "9376f73ef93a81f4cfbb2c443779bba2b5f6bb260288781bd9015eedcfbedc11"
     },
     "elway-conditional-meta": {
       "path": "data/latest/elway-conditional-meta.csv",
       "rows": 2,
-      "sha256": "b7a693a484999c829328b4406b44eb051e256c2683fc9f70522fa2608d27cf6d"
+      "sha256": "89632945312c78f23f67a383297dd870e547d0659b52658a913156a14b046ec0"
     },
     "elway-future-games": {
       "path": "data/latest/elway-future-games.csv",
-      "rows": 63,
-      "sha256": "f326051644c0c9f92be3a6431b3819786fd0ce7c6e49b5c611d06ccd16091501"
+      "rows": 49,
+      "sha256": "29127a87bde2a51a9778fb8bcf8be6de9b89e0455b11fb2b2a94036e83a71e3e"
     },
     "elway-future-games-meta": {
       "path": "data/latest/elway-future-games-meta.csv",
       "rows": 2,
-      "sha256": "883c77c23c046c8f2310aacc12de7595b342cccb0c807b73eecdd497eacecb5b"
+      "sha256": "129df8520c04a51f3db97281b7d8bf5d3c318171a98064e4f105241adca41a71"
     },
     "elway-margin-games": {
       "path": "data/latest/elway-margin-games.csv",
-      "rows": 63,
-      "sha256": "f326051644c0c9f92be3a6431b3819786fd0ce7c6e49b5c611d06ccd16091501"
+      "rows": 49,
+      "sha256": "29127a87bde2a51a9778fb8bcf8be6de9b89e0455b11fb2b2a94036e83a71e3e"
     },
     "elway-margin-games-meta": {
       "path": "data/latest/elway-margin-games-meta.csv",
       "rows": 2,
-      "sha256": "883c77c23c046c8f2310aacc12de7595b342cccb0c807b73eecdd497eacecb5b"
+      "sha256": "129df8520c04a51f3db97281b7d8bf5d3c318171a98064e4f105241adca41a71"
     },
     "elway-margins": {
       "path": "data/latest/elway-margins.csv",
-      "rows": 1463,
-      "sha256": "c05cba6c719ec97a55f2810b1057959f5c6cd15e21c4e2ce66875376bda28d32"
+      "rows": 97,
+      "sha256": "b1192dcff7f1e4212e390224501ee82390a633a48dd357647635c9a53d17417a"
     },
     "elway-margins-meta": {
       "path": "data/latest/elway-margins-meta.csv",
       "rows": 2,
-      "sha256": "8edb18fc87e7fe873bfc3130695a423fa21bd2a2a485fcb021bd037ca9798a90"
+      "sha256": "51a5b2706bc5cbc2fdc9673608f5534b6936ecc9825459df3497f7b750bd76a7"
     },
     "elway-rating-trends": {
       "path": "data/latest/elway-rating-trends.csv",
       "rows": 16,
-      "sha256": "c3fd0a05dc7b68138bb04edb754a67f42b11977f8bb688471dfb11d57042b3dc"
+      "sha256": "4a40b2cac1af6618f0382673c87bf81eeb70f61524e702ca2b80f7ff65c08bc1"
     },
     "elway-scatter": {
       "path": "data/latest/elway-scatter.csv",
       "rows": 32,
-      "sha256": "632c6f2db840e5f48096d9080e990aff8ff1fd66c449af9508c28f8cf1ff9d4b"
+      "sha256": "b9d39f80b592fe5eb5aeeb41941a5f8e74380d0e906d4dd7d899b0b49e3600db"
     },
     "elway-scatter-meta": {
       "path": "data/latest/elway-scatter-meta.csv",
       "rows": 2,
-      "sha256": "a9234dfcffa274c6e103d54f2372a3c7cfe1bf48014615afc11eab2ca08c91fb"
+      "sha256": "0d219ec8fe3752c51009dcecd760b657d541892c7800a9f62cf2d4c9ff9de8dd"
     },
     "elway-seeds": {
       "path": "data/latest/elway-seeds.csv",
       "rows": 32,
-      "sha256": "e9ecf787a361be32d9316ce278dec0edfd5ae72af039d9e4724c19027d567a33"
+      "sha256": "c16bc3f8b75f3544647b3c04caf2e9380f951c405a16e86af023bddb32829435"
     },
     "elway-seeds-meta": {
       "path": "data/latest/elway-seeds-meta.csv",
       "rows": 2,
-      "sha256": "c519e24ce95f9f70b0afb5e76fdefc8d18c52d176b0b439495fc33560e0fb5a1"
+      "sha256": "1b5401d6d89a456e2377a152336cd03743cff2eee9b39fa37ce46d1c182220b3"
     },
     "elway-standings": {
       "path": "data/latest/elway-standings.csv",
       "rows": 32,
-      "sha256": "bdd054ec64898b351382ede90acc07841aca975ee813c62bf594ba360dcfe507"
+      "sha256": "b8cc9a9ea6425effb2ca90227c059264f00d5b4934cc222398b0d3880d1e1a0f"
     },
     "elway-standings-meta": {
       "path": "data/latest/elway-standings-meta.csv",
       "rows": 2,
-      "sha256": "e236b8aeb33fe3870e1534d4e39c3beea15334a3a91eb71a71543df15892c527"
+      "sha256": "a7a4aa3764e2fdb52c913a7e94e9a5e5ddb5b7a4b5e2aabf0c67221775f97be3"
     },
     "elway-team-ratings-injury": {
       "path": "data/latest/elway-team-ratings-injury.csv",
       "rows": 32,
-      "sha256": "632c6f2db840e5f48096d9080e990aff8ff1fd66c449af9508c28f8cf1ff9d4b"
+      "sha256": "b9d39f80b592fe5eb5aeeb41941a5f8e74380d0e906d4dd7d899b0b49e3600db"
     },
     "elway-team-ratings-injury-meta": {
       "path": "data/latest/elway-team-ratings-injury-meta.csv",
       "rows": 2,
-      "sha256": "a9234dfcffa274c6e103d54f2372a3c7cfe1bf48014615afc11eab2ca08c91fb"
+      "sha256": "0d219ec8fe3752c51009dcecd760b657d541892c7800a9f62cf2d4c9ff9de8dd"
     },
     "elway-team-ratings-qb1": {
       "path": "data/latest/elway-team-ratings-qb1.csv",
       "rows": 32,
-      "sha256": "5ea3994565b26db05a7470ce1f6b550e2203642b0b0e4a0d366310ddd5a40477"
+      "sha256": "3f9bba8e56e37be69894a22212537e8926d58684791f7cc6ce34ad2c95625f22"
     },
     "elway-team-ratings-qb1-meta": {
       "path": "data/latest/elway-team-ratings-qb1-meta.csv",
       "rows": 2,
-      "sha256": "1fda459202c17e0a9e5316bc1bd9d42674e89e42e8bcebbfdb0a26c23d1a10b4"
+      "sha256": "7e367ea6dac832c3836cfd824e8cf2dc7fc2038157dd9f3481860d7d51870253"
     },
     "elway-team-ratings-team": {
       "path": "data/latest/elway-team-ratings-team.csv",
       "rows": 32,
-      "sha256": "109002c9200cbf839b4e56383da96840f27dde50d7f0356b3c09b9a8fb2593de"
+      "sha256": "302b8528c34206a6092308b463c61deb0691d0a7d9e38c3bc18e82a06edeef20"
     },
     "elway-team-ratings-team-meta": {
       "path": "data/latest/elway-team-ratings-team-meta.csv",
       "rows": 2,
-      "sha256": "044131d5f4ed2788e6b97569a6b2ee1ec7d475bc5d2fcf8e87aeeea3f326b575"
+      "sha256": "5f1a5ab84141dd9185ed917ac539f8d0848a08df78bc861d4f60f63367fad4bc"
     },
     "elway-win-totals": {
       "path": "data/latest/elway-win-totals.csv",
       "rows": 576,
-      "sha256": "ef04566e5eeb923bad9df1d883b493f89fa432cc5b1f841b8a0b916bc74c2afe"
+      "sha256": "0e3235e5e2f4d09493f1178c4623c81305374d84acc75d9519a9356005a9fd60"
     },
     "elway-win-totals-meta": {
       "path": "data/latest/elway-win-totals-meta.csv",
       "rows": 2,
-      "sha256": "3dbbc878728178a472ec1995c0842e8758fe926ac0dff3b4d813ab56e42584f5"
+      "sha256": "b29f37ae27ef2fe9bcf587f6c98ecebf2401e28de4ae84bbbde87352d500343c"
     },
     "qbert-career": {
       "path": "data/latest/qbert-career.csv",
-      "rows": 524,
-      "sha256": "865074857e81fe744620bbc2ea4ffd199b2e5c439f845eed2f02982500810fbf"
+      "rows": 560,
+      "sha256": "5876eea26761d26474c31db430e7bb89a7875fb634195ae32dedad973cd1b397"
     },
     "qbert-career-roster": {
       "path": "data/latest/qbert-career-roster.csv",
       "rows": 107,
-      "sha256": "6dbb41d8328ac048257d687fbc530c1c4842df62bd9685e8711f09c574edeeef"
+      "sha256": "eb82f390bca770b2846472d1f89471478e3c0d703746d81e04ec32624830ef3d"
     },
     "qbert-depth-charts": {
       "path": "data/latest/qbert-depth-charts.csv",
       "rows": 107,
-      "sha256": "6dbb41d8328ac048257d687fbc530c1c4842df62bd9685e8711f09c574edeeef"
+      "sha256": "eb82f390bca770b2846472d1f89471478e3c0d703746d81e04ec32624830ef3d"
     },
     "qbert-game-by-game": {
       "path": "data/latest/qbert-game-by-game.csv",
-      "rows": 427,
-      "sha256": "8a7d1e5543c28be5ece54a550a1f8959dd1e9252c38d3a0eafddc52bc900496d"
+      "rows": 456,
+      "sha256": "9c64b752ddb588c8a2a998fd170db8fabee75c31e3351f5381deaf43e174fda2"
     },
     "qbert-leaderboard": {
       "path": "data/latest/qbert-leaderboard.csv",
       "rows": 5,
-      "sha256": "e982cd2eb6e227e7cf90b7f0100473e23b4f7391d17e004317e8ff80b9a89688"
+      "sha256": "9012b67150feb01fbb14140a1bfe59dd2256dd5708f17a4f8eeaea7958f11608"
     },
     "qbert-leaderboard-roster": {
       "path": "data/latest/qbert-leaderboard-roster.csv",
       "rows": 107,
-      "sha256": "6dbb41d8328ac048257d687fbc530c1c4842df62bd9685e8711f09c574edeeef"
+      "sha256": "eb82f390bca770b2846472d1f89471478e3c0d703746d81e04ec32624830ef3d"
     },
     "qbert-lifetime-table": {
       "path": "data/latest/qbert-lifetime-table.csv",
       "rows": 528,
-      "sha256": "119bdcb601f3be8f093e84d9a9d663ac5f10358db30dea0c1873556a8d64036a",
-      "updated_at": "2026-12-19T20:19:01.152592+00:00"
+      "sha256": "76c1cc6e892d1abe58ba2b621d606255b5d133965a39ddd649a1d714e792cfba",
+      "updated_at": "2026-12-21T17:15:36.247032+00:00"
     },
     "qbert-projection-week": {
       "path": "data/latest/qbert-projection-week.csv",
       "rows": 1,
-      "sha256": "3fe03441d55f20a96f44eda6f2ef495deed4647f69f1adf47bab743aa8f121c1"
+      "sha256": "e4c92a96533095bbd311c2ad657df88a84fd72bafacc2b3d0e2b2c87e686f633"
     },
     "qbert-projections-table": {
       "path": "data/latest/qbert-projections-table.csv",
       "rows": 107,
-      "sha256": "eed2b9887846ed56f64b3ad4f8b40564edd4d27f5b50c8acbbccd5c6f0207209",
-      "updated_at": "2026-12-19T20:19:01.152592+00:00"
+      "sha256": "4e011707c037cf1ccd8d0ef8ecfd42b3d76b113712aa29371609d0f043fd7fcd",
+      "updated_at": "2026-12-21T17:15:36.247032+00:00"
     },
     "qbert-season-table": {
       "path": "data/latest/qbert-season-table.csv",
       "rows": 79,
-      "sha256": "97c84617f893e90c8580cbc8bcc3f69703041957a51426b7170629e38a5b10d1",
-      "updated_at": "2026-12-19T20:19:01.152592+00:00"
+      "sha256": "eec4205dda3a6389c50a4d13ab1b5ab1f2709cd7bc0d5d1d8009fb982d154111",
+      "updated_at": "2026-12-21T17:15:36.247032+00:00"
     }
   },
-  "published_at": "2026-12-19T20:19:01.152592+00:00",
+  "published_at": "2026-12-21T17:15:36.247032+00:00",
   "schema": 1
 }
